@@ -190,7 +190,7 @@
   "moduleExtensions": {
     "@@elodie_bazel_rules+//nix:definitions.bzl%nix_toolchain_extension": {
       "general": {
-        "bzlTransitiveDigest": "oNsGgBOn6sgZsoCYpUVO0XYE8X7Ri9lrLNpSAl0UAXw=",
+        "bzlTransitiveDigest": "lIHPG9UFmeBmftSEDWDbF9qSeR3Y/pnQ7NkCYtKHl7A=",
         "usagesDigest": "d5ltoqnNu/kSK7fJDJ1GAxKZxaKLUER0+6jdTvWQ0RU=",
         "recordedInputs": [],
         "generatedRepoSpecs": {
@@ -199,6 +199,12 @@
             "attributes": {
               "flake_output": "ghc-env",
               "has_lib": true
+            }
+          },
+          "nix_binutils": {
+            "repoRuleId": "@@elodie_bazel_rules+//nix:definitions.bzl%nix_repo",
+            "attributes": {
+              "flake_output": "binutils"
             }
           },
           "nix_xlsx2csv": {
