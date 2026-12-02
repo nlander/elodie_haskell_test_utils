@@ -10,6 +10,7 @@ pattern p = Options.singleOption <$> Runners.parseTestPattern p
 
 runTest :: TestTree -> String -> IO ()
 runTest tests p = do
+  print "Un cambio pequeño"
   let mOptions = pattern p
   case mOptions of
     Nothing -> putStrLn "Parsing pattern failed"
