@@ -7,5 +7,5 @@ bazel_dep(name = "elodie_bazel_rules", version = "0.1.0")
 git_override(
     module_name = "elodie_bazel_rules",
     remote = "https://github.com/nlander/elodie_bazel_rules.git",
-    commit = "06a5d46691794988f4196c6e573bfb7d8e154671",
+    commit = "cd168a9671fd3d613b02f400ad10a9e992352f4c",
 )
